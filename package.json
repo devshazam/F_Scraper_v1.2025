@@ -1,0 +1,42 @@
+{
+  "name": "f_scraper_v1.25",
+  "version": "2.1.0",
+  "description": "",
+  "main": "dist/index.ts",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/index.ts",
+    "dev": "nodemon src/server.ts",
+    "dev-type": "ts-node src/server.ts",
+    "postinstall": "prisma generate"
+  },
+  "keywords": [],
+  "author": "devshazam@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "@types/selenium-webdriver": "^4.1.28",
+    "cheerio": "^1.0.0",
+    "connect-timeout": "^1.9.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.0",
+    "prisma": "^6.6.0",
+    "resend": "^4.2.0",
+    "selenium-webdriver": "^4.31.0",
+    "serpapi": "^2.1.0",
+    "sqlite3": "^5.1.7",
+    "unirest": "^0.6.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@prisma/client": "^6.6.0",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.16",
+    "@types/nodemailer": "^6.4.17",
+    "eslint": "^9.23.0",
+    "nodemon": "^3.1.9",
+    "prettier": "^3.5.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
